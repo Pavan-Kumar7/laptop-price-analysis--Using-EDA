@@ -15,7 +15,7 @@ A Python-based exploratory data analysis project using laptop listings collected
 └── README.md
 ```
 
-The original uploaded ZIP and original `.xls`-named dataset are retained in the repository root. Inspection showed that the `.xls` file is actually UTF-8 comma-separated text, not an Excel workbook. A correctly named CSV copy is included in `data/`.
+The original uploaded ZIP is retained in the repository root; it contains the original HTML notebook export, PowerPoint presentation, and dataset. The separate `.xls`-named dataset is also retained. Inspection showed that this `.xls` file is actually UTF-8 comma-separated text, not an Excel workbook. A correctly named CSV copy is included in `data/`.
 
 ## Dataset
 
